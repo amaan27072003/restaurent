@@ -1,0 +1,9 @@
+item_name,category,price,gst
+Pizza,Main Course,350,5
+Pasta,Main Course,280,5
+Burger,Main Course,150,5
+Coca-Cola,Beverage,50,5
+Water Bottle,Beverage,20,0
+French Fries,Snack,90,5
+Ice Cream,Dessert,120,5
+Coffee,Beverage,80,5
